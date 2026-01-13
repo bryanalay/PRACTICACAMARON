@@ -9,4 +9,6 @@ import { RouterOutlet } from '@angular/router';
 })
 export class App {
   protected readonly title = signal('PRACTICACAMARON');
+  protected readonly year = signal('2026 eneroooo');
+  public readonly day = signal('12 arroz');
 }

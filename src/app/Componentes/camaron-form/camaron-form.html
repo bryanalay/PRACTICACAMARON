@@ -1,0 +1,17 @@
+<form [formGroup]="miformulario" (ngSubmit)="guardar()"  action="" method="post">
+  <div class="field">
+    <label>Codigo:</label>
+    <input formControlName="codigo" type="text">
+  </div>
+  <div class="field">
+    <label>Hectareas:</label>
+    <input formControlName="hectareas" type="text">
+  </div>
+  <button type="submit">
+    Guardar piscina
+  </button>
+
+</form>
+<button (click)="editar()">
+  Aditar piscina
+</button>

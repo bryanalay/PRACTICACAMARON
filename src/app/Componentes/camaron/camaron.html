@@ -1,0 +1,13 @@
+<div class="contenedor-piscinas" >
+  <h3>Listado de Piscinas Activas</h3>
+
+  @for (piscina of piscinas(); track piscina.piscinaId){
+    <li (click)="seleciconarPiscina(piscina)">
+      <strong>Codigo: {{piscina.codigo}}</strong> - 
+      <strong>Hectarea: {{piscina.hectareas}}</strong>
+    </li>
+  }
+
+  <app-camaron-form [piscinaParaEditar]="piscinaSeleccionada()"></app-camaron-form>
+
+</div>
